@@ -1,0 +1,6 @@
+{
+  "name": "Music Generation with AI",
+  "description": "Interactive web showcase and MIDI synthesizer for LSTM-based classical music generation trained on Bach chorales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
